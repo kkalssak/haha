@@ -417,7 +417,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
       </div>
       <div class="card" data-a style="--i:2;min-height:520px">
         <div class="lab" style="margin-bottom:6px">Gemini</div><div class="sm" style="margin-bottom:14px">구글 워크스페이스 연동</div>
-        <div class="txt" style="font-size:22px">· 구글 시트·폼·드라이브와 잇는 Apps Script 코드에 강점<br>· 긴 교육과정 문서를 한꺼번에 넣고 구성<br>· 캔버스 화면을 링크로 공유</div>
+        <div class="txt" style="font-size:22px">· 구글 시트·폼·드라이브와 잇는 Apps Script 코드에 강점<br>· 긴 교육과정 문서를 한꺼번에 넣고 구성<br>· 캔버스 화면을 링크로 공유, <b class="or">Google Sites</b>로 내보내 게시</div>
         <div style="position:absolute;left:26px;right:26px;bottom:22px;border-top:2px solid var(--line);padding-top:14px"><div class="sm">학생 계정</div><div style="font-size:40px;font-weight:900;line-height:1.5">학교 설정 확인</div><div class="sm">관리자 허용 여부</div></div>
       </div>
     </div>
@@ -527,7 +527,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
       <div class="card" data-a style="--i:1"><div class="lab" style="margin-bottom:10px">기능 추가</div><div class="txt" style="font-size:22px">"상단에 3분 타이머를 추가하고, 시간이 끝나면 화면이 깜박이며 알림음이 울리게 해 줘."</div></div>
       <div class="card" data-a style="--i:2"><div class="lab" style="margin-bottom:10px">오류 해결</div><div class="txt" style="font-size:22px">"초기화가 안 돼. F12 콘솔에 'Cannot read properties of null'이라고 떠. 원인을 찾아 전체 코드를 줘."</div></div>
     </div>
-    <div class="banner" data-a style="--i:4;margin-top:22px;background:var(--brick)"><span class="k">주의</span><span class="t" style="font-size:23px">AI 미리보기 창은 브라우저 저장소(localStorage)를 막는 경우가 많다.<br>저장 기능은 크롬에서 직접 열어 확인하고, 배포 주소에서도 새로고침해 다시 확인!</span></div>
+    <div class="banner" data-a style="--i:4;margin-top:22px;background:var(--brick)"><span class="k">주의</span><span class="t" style="font-size:23px">AI 미리보기 창은 브라우저 저장소(localStorage)를 막는 경우가 많다.<br>저장 기능은 크롬에서 직접 열어 확인하고, 배포 주소에서도 새로고침해 다시 확인!<br><span style="font-size:19px;opacity:.9">(Claude 아티팩트는 공유한 주소로 열면 저장소가 작동)</span></span></div>
   </div>
   <div class="band"><i class="bar"></i><div class="sec">Ⅲ-3단계</div><h2>한 번에 완벽하지 않다: <span style="color:var(--ye)"><span class="cnt" data-to="3">0</span>~<span class="cnt" data-to="4">0</span>회</span> 대화로 다듬기</h2><div class="note">미리보기: Claude 아티팩트, ChatGPT 캔버스 등</div><button class="appbtn" data-app="1" aria-label="우리 반 모둠 점수판(수정본) 열기">▶ 만든 앱 열어 보기</button><div class="pg"></div></div>
 </section>
@@ -581,6 +581,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
   <div class="body bars" style="top:30px">
     <div class="b"><span class="nm">Claude 아티팩트</span><div class="tr"><div class="fl" style="--w:20%"></div></div><span class="vl">★☆☆☆☆ 제한적(저장)</span></div>
     <div class="b"><span class="nm">ChatGPT 캔버스·Sites</span><div class="tr"><div class="fl" style="--w:20%"></div></div><span class="vl">★☆☆☆☆ 제한적</span></div>
+    <div class="b"><span class="nm">Gemini → Google Sites</span><div class="tr"><div class="fl" style="--w:20%"></div></div><span class="vl">★☆☆☆☆ 화면만</span></div>
     <div class="b"><span class="nm">Google Apps Script</span><div class="tr"><div class="fl" style="--w:40%"></div></div><span class="vl">★★☆☆☆ 구글 서버</span></div>
     <div class="b"><span class="nm">GitHub Pages</span><div class="tr"><div class="fl" style="--w:40%"></div></div><span class="vl">★★☆☆☆ 정적</span></div>
     <div class="b"><span class="nm">Netlify</span><div class="tr"><div class="fl" style="--w:40%"></div></div><span class="vl">★★☆☆☆ 서버리스</span></div>
@@ -604,7 +605,9 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
           <b>한계</b> 커스텀 도메인 불가, 외부 서버 호출 제약<br>
           <b>배포</b> 아티팩트 창에서 작동 확인 → <b class="or">공유(Share)</b> → '링크가 있는 모든 사용자' → 링크 복사<br>
           <span class="sm">(2026. 9. 16. 이전 '레거시' 아티팩트는 Publish 버튼)</span><br>
-          <b>확인</b> 크롬 시크릿 창에서 로그인 없이 열리는지</div>
+          <b>확인</b> 크롬 시크릿 창에서 로그인 없이 열리는지<br>
+          <b>수정</b> 다시 공유하면 같은 링크에 반영<br>
+          <span class="sm">무료 요금제는 문서·슬라이드·시트만 링크 공유 · 학교 계정은 '외부 공유' 허용 필요</span></div>
         <div class="banner" style="margin-top:18px;padding:14px 22px"><span class="k">수업 예</span><span class="t" style="font-size:21px">쉬는 시간에 한자 카드 앱 → QR 코드로 배포</span></div>
       </div>
       <div class="card" data-a style="--i:1;min-height:510px">
@@ -614,19 +617,46 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
           <span class="sm">(웹에서 Work 선택 → '웹사이트' 또는 @Sites로 요청)</span><br>
           <b>한계</b> 플랫폼 종속. 공개 게시한 사이트는 계정 없이 열람. Sites에 저장한 학생 응답은 OpenAI 서버에 남음<br>
           <b>권장</b> AI 챗봇은 교사용 도우미로</div>
-        <div class="banner" style="margin-top:18px;padding:14px 22px;background:var(--brick)"><span class="k">참고</span><span class="t" style="font-size:19px">맞춤형 GPT(GPTs)는 2026. 12. 11. 종료, 플러그인으로 전환</span></div>
+        <div class="banner" style="margin-top:18px;padding:14px 22px;background:var(--brick)"><span class="k">참고</span><span class="t" style="font-size:19px">맞춤형 GPT(GPTs)는 2026. 12. 11. 종료됨(플러그인으로 전환)</span></div>
       </div>
     </div>
   </div>
   <div class="band"><i class="bar"></i><div class="sec">Ⅳ-3. 가. AI 서비스 자체 공유</div><h2>서버·도메인 없이 링크로 바로</h2><div class="pg"></div></div>
 </section>
 
+<section class="slide">
+  <div class="body">
+    <div class="grid g2" style="gap:22px">
+      <div class="card" data-a style="--i:0;min-height:510px">
+        <div class="hd"><span class="lab" style="font-size:30px">Gemini 캔버스 → Google Sites</span><span class="tag or">★☆☆☆☆</span></div>
+        <div class="txt" style="font-size:23px">
+          <b>강점</b> 캔버스 기본 공유 링크는 제미나이 화면 안에서 열리지만, 구글 사이트로 내보내면 <b class="or">독립된 웹 주소</b>. 위아래에 안내 글·그림 추가<br>
+          <b>배포</b> 캔버스 <b class="or">[내보내기 → Google Sites]</b> → 비공개 초안 → [게시] → 공개 범위 설정<br>
+          <b>한계</b> 화면만 보여 줌. 학생 응답 저장은 GAS로<br>
+          <b class="br">학교 계정</b> 관리자가 구글 사이트 생성을 허용해야 메뉴가 보임</div>
+        <div class="banner" style="margin-top:18px;padding:14px 22px"><span class="k">수업 예</span><span class="t" style="font-size:21px">성어 퀴즈를 구글 사이트에 넣고 활동 안내를 덧붙인 한 페이지 학습지</span></div>
+      </div>
+      <div class="card" data-a style="--i:1;min-height:510px">
+        <div class="hd"><span class="lab ink" style="font-size:30px">고친 뒤 다시 올리면?</span></div>
+        <table class="t" style="margin-top:6px">
+          <tr><th style="width:30%">서비스</th><th>고친 내용 반영</th></tr>
+          <tr><td>Claude</td><td>다시 공유 → <b class="or">같은 링크</b></td></tr>
+          <tr><td>ChatGPT Sites</td><td>다시 게시 → <b class="or">같은 주소</b></td></tr>
+          <tr><td>Gemini → Sites</td><td>다시 내보내면 <b class="br">새 주소</b><br><span class="sm">주소 유지: 사이트의 삽입 코드를 바꾸고 다시 게시</span></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="band"><i class="bar"></i><div class="sec">Ⅳ-3. 가. AI 서비스 자체 공유</div><h2>제미나이는 구글 사이트로 내보낸다</h2><div class="note">Gemini 캔버스 → Google Sites 내보내기(2026. 10.~) · 개인 계정·워크스페이스 모두</div><div class="pg"></div></div>
+</section>
+
+<!-- 18-2 Gemini → Google Sites 추가 -->
 <!-- 18 정적 호스팅 -->
 <section class="slide">
   <div class="body">
     <div class="grid g4" style="gap:16px">
       <div class="card" data-a style="--i:0;min-height:530px;border:3px solid var(--or)"><div class="lab">GitHub Pages</div><div class="tag or" style="margin:8px 0 14px">★★☆☆☆ 추천</div><div class="txt" style="font-size:22px"><b>강점</b> 파일 몇 개를 무료로 가장 단순하게<br><b>한계</b> 서버 기능·API 키 숨김 불가, 무료는 코드 전체 공개<br><b>수업 예</b> 1년간 만든 웹앱을 모은 '한문 수업 자료실'</div></div>
-      <div class="card" data-a style="--i:1;min-height:530px"><div class="lab">Netlify</div><div class="tag" style="margin:8px 0 14px">★★☆☆☆</div><div class="txt" style="font-size:22px"><b>강점</b> 폴더를 끌어다 놓으면 주소 생성<br><b class="br">한계 로그인 없이 올리면 1시간 안에 삭제</b><br><b>배포</b> 로그인 → app.netlify.com/drop에 폴더 끌어다 놓기</div></div>
+      <div class="card" data-a style="--i:1;min-height:530px"><div class="lab">Netlify</div><div class="tag" style="margin:8px 0 14px">★★☆☆☆</div><div class="txt" style="font-size:22px"><b>강점</b> 폴더를 끌어다 놓으면 주소 생성<br><b class="br">한계 로그인 없이 올리면 1시간 안에 삭제</b>(그전엔 임시 비밀번호)<br><b>배포</b> 로그인 → app.netlify.com/drop에 폴더 끌어다 놓기</div></div>
       <div class="card" data-a style="--i:2;min-height:530px"><div class="lab ink">Vercel</div><div class="tag" style="margin:8px 0 14px">★★☆☆☆</div><div class="txt" style="font-size:22px"><b>강점</b> React·Next.js 최적화, GitHub 연동 자동 배포<br><b>한계</b> 무료(Hobby)는 비상업적 용도<br><b>배포</b> Add New → Project → 저장소 Import → (환경변수) → Deploy</div></div>
       <div class="card" data-a style="--i:3;min-height:530px"><div class="lab ink">Cloudflare Pages</div><div class="tag" style="margin:8px 0 14px">★★☆☆☆</div><div class="txt" style="font-size:22px"><b>강점</b> 무료에서도 대역폭이 넉넉<br><b>한계</b> 서버 실행 환경 제약. 계정 없는 Cloudflare Drop은 1시간 임시 미리보기<br><b>배포</b> Workers &amp; Pages → 만들기 → Pages</div></div>
     </div>
@@ -646,7 +676,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
       </div>
       <div style="display:flex;flex-direction:column;gap:14px">
         <div class="card" data-a style="--i:1;flex:1"><div class="lab ink">Firebase Hosting <span class="sm">★★★</span></div><div class="sm">로그인·실시간 DB·호스팅 통합. CLI 필요, Functions는 종량제(Blaze)</div></div>
-        <div class="card" data-a style="--i:2;flex:1"><div class="lab ink">Render / Railway <span class="sm">★★★</span></div><div class="sm">백엔드 서버+DB. 무료 서버는 쉬면 잠듦, Railway 무료는 월 1달러 사용량</div></div>
+        <div class="card" data-a style="--i:2;flex:1"><div class="lab ink">Render / Railway <span class="sm">★★★</span></div><div class="sm">백엔드 서버+DB. 무료 서버는 쉬면 잠듦, Railway 무료는 월 5달러 사용량</div></div>
         <div class="card" data-a style="--i:3;flex:1"><div class="lab ink">Streamlit / Hugging Face <span class="sm">★★★</span></div><div class="sm">파이썬만으로 대시보드·AI 데모. 디자인 자유도 낮음</div></div>
       </div>
     </div>
@@ -663,7 +693,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
           <tr data-a style="--i:0"><th style="width:46%">앱 유형</th><th>추천 배포</th></tr>
           <tr data-a style="--i:1"><td>교사 PC·전자칠판용 수업 도구</td><td><b class="or">HTML 파일 그대로</b>(배포 불필요)</td></tr>
           <tr data-a style="--i:1"><td>PC·크롬북에서 학생이 쓰고 결과만 공유</td><td><b class="or">드라이브로 파일 배포</b> + 패들렛 등 공유 보드</td></tr>
-          <tr data-a style="--i:2"><td>수업용 미니 앱, 오늘 쓸 퀴즈</td><td><b class="or">Claude 아티팩트</b> / Netlify(로그인 후)</td></tr>
+          <tr data-a style="--i:2"><td>수업용 미니 앱, 오늘 쓸 퀴즈</td><td><b class="or">Claude 아티팩트</b> / Gemini → Google Sites / Netlify(로그인 후)</td></tr>
           <tr data-a style="--i:2"><td>계속 쓸 학습 앱, 수업 자료실</td><td><b class="or">GitHub Pages</b> / Cloudflare Pages</td></tr>
           <tr data-a style="--i:3"><td>응답 모으기, 상담 예약, 과제 취합</td><td><b class="or">Google Apps Script</b></td></tr>
           <tr data-a style="--i:4"><td>로그인·실시간 동기화가 핵심인 앱</td><td>Firebase(+Auth, Firestore)</td></tr>
@@ -707,7 +737,7 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
       <div class="st" data-a style="--i:7;padding:14px;background:var(--ink)"><div class="lab" style="font-size:21px;color:var(--ye)">학교장 확정</div></div>
     </div>
   </div>
-  <div class="band"><i class="bar"></i><div class="sec">Ⅴ-4. 학습지원 소프트웨어와 학교운영위원회 심의</div><h2>정규 교육과정에 쓰면 심의 대상</h2><div class="note">「초·중등교육법」 제29조의2(2025. 8. 14. 신설, 2026. 3. 1. 시행) · 교육부 기준(2025. 12.)</div><div class="pg"></div></div>
+  <div class="band"><i class="bar"></i><div class="sec">Ⅴ-4. 학습지원 소프트웨어와 학교운영위원회 심의</div><h2>정규 교육과정에 쓰면 심의 대상</h2><div class="note">「초·중등교육법」 제29조의2(2025. 8. 14. 개정(공포)으로 신설, 기준 준수·심의 조항 2026. 3. 1. 시행) · 교육부 기준(2025. 12.)</div><div class="pg"></div></div>
 </section>
 
 <!-- 23 최신 동향 타임라인 -->
@@ -719,9 +749,9 @@ table.t td:first-child{border-radius:12px 0 0 12px;font-weight:700}table.t td:la
         <div data-a style="--i:1"><div class="dot"></div><div class="dt">2025. 8. 14.</div><div class="ds">「초·중등교육법」 제29조의2 신설</div></div>
         <div data-a style="--i:3"><div class="dot"></div><div class="dt">2025. 12. 30.</div><div class="ds">교육부 선정기준·가이드라인 발표(대상·제외, 필수·선택기준, 4단계 절차)</div></div>
         <div data-a style="--i:5"><div class="dot"></div><div class="dt">2026. 1.</div><div class="ds">심의 가이드(안)·에듀집 게시판. 교원단체 간소화 요구, 경기교육청 법 개정 제기</div></div>
-        <div data-a style="--i:7"><div class="dot"></div><div class="dt">2026. 3. 1.</div><div class="ds">제29조의2 시행. 학교별 학운위 심의</div></div>
+        <div data-a style="--i:7"><div class="dot"></div><div class="dt">2026. 3. 1.</div><div class="ds">기준 준수·심의 조항 시행. 학교별 학운위 심의</div></div>
         <div data-a style="--i:9"><div class="dot"></div><div class="dt">2026. 3. 5.</div><div class="ds">안전성 확보 SW 심의 면제 개정안 발의(김민전 의원 등 10인)</div></div>
-        <div data-a style="--i:11"><div class="dot" style="background:var(--or)"></div><div class="dt or">2026. 12.</div><div class="ds">개정안 처리 결과·교육부령은 연수 직전 확인 필요</div></div>
+        <div data-a style="--i:11"><div class="dot" style="background:var(--or)"></div><div class="dt or">2027. 1.</div><div class="ds">개정안 처리 결과·교육부령은 연수 직전 확인 필요</div></div>
       </div>
     </div>
     <div class="banner" data-a style="--i:13;margin-top:34px"><span class="k">헷갈리는 사례</span><span class="t" style="font-size:20px">교육청 플랫폼·저작도구도 학생 개인정보를 처리하면 심의 대상 · 정규 교과라면 일시적 사용도 심의(일문일답 2025. 12. · 심의 가이드(안) 2026. 1.)</span></div>
